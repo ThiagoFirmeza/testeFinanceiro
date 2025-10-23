@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz: Mercado Financeiro</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div id="homeScreen" class="screen active">
+      <h1>🧠 Quiz: Mercado Financeiro</h1>
+      <h3>Teste seus conhecimentos</h3>
+      <p>Descubra seu nível e veja como você se compara à média.</p>
+      <button id="startBtn" class="btn-primary">Começar o Quiz</button>
+    </div>
+
+    <div id="quizScreen" class="screen">
+      <div class="progress">
+        <div id="progressBar"></div>
+      </div>
+      <h2 id="qNumber"></h2>
+      <p id="qText"></p>
+      <div id="choices"></div>
+      <div class="nav">
+        <button id="prevBtn" class="btn">Voltar</button>
+        <button id="nextBtn" class="btn">Próxima</button>
+        <button id="finishBtn" class="btn-primary" style="display:none;">Finalizar Quiz</button>
+      </div>
+    </div>
+
+    <div id="resultScreen" class="screen">
+      <h2>Resultado Final</h2>
+      <p>Acertos: <strong id="correctAnswers"></strong> / 22</p>
+      <p>Pontuação: <span id="scoreDisplay" style="font-weight: 700;"></span></p>
+      <p id="funMessage" class="fun-text"></p>
+      
+      <div class="chart-container">
+        <canvas id="iqChart"></canvas>
+      </div>
+      <p class="avg">Média (simulada): 12 acertos</p>
+
+      <div class="ebook-promo">
+        
+        <img src="Gabarito do Mercado Financeiro.png" alt="Capa do E-book Gabarito do Mercado Financeiro" class="ebook-cover-img">
+        
+        <h3>Domine o Mercado Financeiro</h3>
+        <p id="ebook-message">Sua mensagem personalizada sobre o e-book aparecerá aqui.</p>
+        <button id="ebook-btn" class="btn-primary">Quero o E-book! (em breve)</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
